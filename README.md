@@ -1,16 +1,17 @@
-## Hi there 👋
 
-<!--
-**senthil7035-collab/senthil7035-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B+I'm+Senthil+Nathan+A;Aspiring+AI+Engineer;Building+Intelligent+Applications;Machine+Learning+%7C+Deep+Learning+%7C+Python" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00C9FF&height=120&section=header" />
+
+</div>
+
+## 💫 About Me
+
+- 🎓 AI & Data Science Student
+- 🤖 Passionate about Artificial Intelligence and Machine Learning
+- 💻 Building real-world AI applications
+- 🧠 Exploring Deep Learning, NLP and LLMs
+- ☁️ Learning Cloud Computing and MLOps
+- 🚀 Goal: Become a skilled AI Engineer
